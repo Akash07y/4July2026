@@ -1,0 +1,26 @@
+{
+  "defaultEnv" : "QA",
+
+  "environment" : {
+    "QA" : {
+      "browserName" : "chrome",
+      "baseUrl" : "https://www.amazon.in/",
+      "username" : "TestQAUser",
+      "password" : "567894"
+    },
+
+    "Stage" : {
+      "browserName" : "chrome",
+      "baseUrl" : "https://www.amazon.in/",
+      "username" : "TestStageUser",
+      "password" : "6985455"
+    },
+
+    "Prod" : {
+      "browserName" : "chrome",
+      "baseUrl" : "https://www.amazon.in/",
+      "username" : "TestProdUser",
+      "password" : "12374"
+    }
+  }
+}
