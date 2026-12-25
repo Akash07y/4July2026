@@ -91,10 +91,6 @@ public class HomePage {
         this.wait = new WebDriverWait(this.driver, Duration.ofSeconds(timeOut));
     }
 
-    public void testWait123(int timeOut){
-        this.wait = new WebDriverWait(this.driver, Duration.ofSeconds(timeOut));
-    }
-
     public void selectDay_ofBirth()
     {
         try{
