@@ -87,6 +87,18 @@ public class LoginPage {
             PageFactory.initElements(driver, this);  // searchContex = driver_1 = new ChomreDriver()
         }
 
+        public void clickCheckout(){
+
+            try
+            {
+                wait.until(ExpectedConditions.visibilityOf(amezonPayOption));
+                Assert.assertEquals(amezonPayOption.getText(), "Amezon Pay");
+                amezonPayOption.click();
+            }
+            catch (Exception e) {
+                throw new RuntimeException(e);
+            }
+        }
         public void verifyPage(){
             try {
                 SoftAssert softAssert = new SoftAssert();
