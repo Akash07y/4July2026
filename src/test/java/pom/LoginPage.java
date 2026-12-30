@@ -91,9 +91,12 @@ public class LoginPage {
 
             try
             {
+                wait.until(ExpectedConditions.elementToBeClickable(amezonPayOption));
+                Assert.assertTrue(false);
                 wait.until(ExpectedConditions.visibilityOf(amezonPayOption));
                 Assert.assertNotEquals(amezonPayOption.getText(), "Amezon Pay");
                 amezonPayOption.click();
+                amezonPayOption.sendKeys("Test");
             }
             catch (Exception e) {
                 throw new RuntimeException(e);
@@ -103,8 +106,7 @@ public class LoginPage {
             try {
                 SoftAssert softAssert = new SoftAssert();
 
-                Assert.assertNotEquals(driver.getTitle(), "https://www.amazon.in/ref=nav_logo");
-                Assert.assertNotEquals(driver.getCurrentUrl(), "https://www.amazon.in/ref=nav_logo");
+                Assert.assertEquals(driver.getCurrentUrl(), "https://www.amazon.in/ref=nav_logo");
                 softAssert.assertEquals(driver.getTitle(), "Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in");
 
                 wait.until(ExpectedConditions.visibilityOf(amezonPayOption));
