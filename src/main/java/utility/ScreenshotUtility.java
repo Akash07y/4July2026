@@ -30,6 +30,7 @@ public class ScreenshotUtility {
 
         } catch (Exception e) {
             System.err.println(" Failed to attach the Screenshot : " + e.getMessage());
+            System.err.println(" Screenshot not attached in the report");
         }
 
     }
