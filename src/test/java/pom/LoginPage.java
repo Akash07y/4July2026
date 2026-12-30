@@ -91,7 +91,7 @@ public class LoginPage {
 
             try
             {
-                wait.until(ExpectedConditions.visibilityOf(amezonPayOption));
+               // wait.until(ExpectedConditions.visibilityOf(amezonPayOption));
                 Assert.assertEquals(amezonPayOption.getText(), "Amezon Pay");
                 amezonPayOption.click();
             }
