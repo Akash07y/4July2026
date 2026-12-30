@@ -93,6 +93,8 @@ public class LoginPage {
             {
                 wait.until(ExpectedConditions.elementToBeClickable(amezonPayOption));
                 Assert.assertTrue(false);
+                wait.until(ExpectedConditions.visibilityOf(amezonPayOption));
+                Assert.assertNotEquals(amezonPayOption.getText(), "Amezon Pay");
                 amezonPayOption.click();
                 amezonPayOption.sendKeys("Test");
             }
